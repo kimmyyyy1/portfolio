@@ -87,6 +87,7 @@ export const TECH_MARQUEE_ITEMS: string[] = [
   'Web Speech API',
   'Unity 2D',
   'C# (.NET)',
+  'cPanel',
   'Docker & Render',
 ];
 
@@ -112,12 +113,12 @@ export const PROFILE = {
     capstone: 'MindMaster — Multi-Grid Sudoku Android Game (Unity 2D & C#)',
   },
   resumeSummary:
-    'Full-Stack Web & Mobile Developer experienced in architecting, securing, and shipping multi-app client ecosystems for the National Academy of Sports plus PilaFree (public healthcare queue & SMS system) using Laravel (12–13), Livewire (3–4), PHP 8.2–8.3, MySQL, Tailwind CSS, Alpine.js, Capacitor (Android/iOS), Docker, and RESTful Sync APIs.',
+    'Full-Stack Web & Mobile Developer experienced in architecting, securing, deploying, and managing multi-app client ecosystems on cPanel (domains, SSL, MySQL, cron jobs) for the National Academy of Sports plus PilaFree (public healthcare queue & SMS system) using Laravel (12–13), Livewire (3–4), PHP 8.2–8.3, MySQL, Tailwind CSS, Alpine.js, Capacitor (Android/iOS), Docker, and RESTful Sync APIs.',
   engineeringPrinciples: [
     {
       title: 'End-to-End Ownership',
       description:
-        'From database schema and RBAC policies to responsive UI, PDF/Excel exports, and Android/PWA packaging.',
+        'From database schema and RBAC policies to responsive UI, PDF/Excel exports, cPanel hosting/deployment, and Android/PWA packaging.',
     },
     {
       title: 'Security & Auditability First',
@@ -184,6 +185,7 @@ export const PROJECTS: ProjectItem[] = [
       'Capacitor 8 hybrid packaging (@capacitor/android & @capacitor/ios) pointing to sais.nas.edu.ph with local/push notifications alongside Laravel Sanctum API tokens.',
       'Dedicated Security Control Center tracking login attempts, active sessions, firewall rules, and OTP/SSO autologin flows.',
       'Automated IntranetSyncController API exposing verified student and enrollment summaries to the central NAS Intranet.',
+      'Deployed and managed on cPanel hosting (custom subdomain, SSL, MySQL database, and production environment configuration).',
     ],
     verifiedModules: [
       'Admissions Masterlist & Applicant Status Monitor',
@@ -207,6 +209,7 @@ export const PROJECTS: ProjectItem[] = [
       'Spatie MediaLibrary',
       'DomPDF',
       'PhpSpreadsheet',
+      'cPanel',
     ],
     highlights: [
       'Live in production at sais.nas.edu.ph',
@@ -246,6 +249,7 @@ export const PROJECTS: ProjectItem[] = [
       'Cross-system API bridge via StudentPortalApi and MonitoringSystemApi pulling real-time institutional data into unified executive views.',
       'Canonical Org Chart slot-pinning engine with personnel profile editing and avatar upload/removal.',
       'Installable PWA (manifest.webmanifest, sw.js, offline.html) plus cron-driven daily event notifications.',
+      'Production deployment and server administration via cPanel (subdomain routing, SSL, MySQL, and scheduled cron jobs).',
     ],
     verifiedModules: [
       'Interactive Organizational Chart (Canonical Slot Pinning & Avatars)',
@@ -265,6 +269,7 @@ export const PROJECTS: ProjectItem[] = [
       'Google OAuth SSO',
       'AI Chat Integration',
       'Cron Automation',
+      'cPanel',
     ],
     highlights: [
       'Live in production at intranet.nas.edu.ph',
@@ -304,6 +309,7 @@ export const PROJECTS: ProjectItem[] = [
       'Dedicated data models for Athletes Trained, OC-1 Learning Standards, Medals, Retention, Facilities, and Programs.',
       'Hardened MonitoringSyncController REST API exposing OC-1 learning standards and KPI summaries to the NAS Intranet.',
       'Spatie Export integration for standardized agency reporting deliverables.',
+      'Deployed and maintained in production via cPanel (subdomain, SSL, PHP environment, and MySQL database management).',
     ],
     verifiedModules: [
       'Executive KPI Scorecards (OC-1 to OP-3) & FY Filters',
@@ -324,6 +330,7 @@ export const PROJECTS: ProjectItem[] = [
       'Vite',
       'Spatie Export',
       'REST Sync API',
+      'cPanel',
     ],
     highlights: [
       'Live in production at monitoringandevaluation.nas.edu.ph',
@@ -570,8 +577,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
       { name: 'Spatie Permission (RBAC)', context: 'Multi-role institutional access' },
       { name: 'Spatie Activitylog & Audit Trails', context: 'Compliance & traceability' },
       { name: 'OTP, SSO Autologin & Sessions', context: 'Active session & firewall rules' },
-      { name: 'Git Branching & Staging/Prod', context: 'Clean release workflows' },
-      { name: 'Docker, Render & Vercel', context: 'Container & cloud deployment' },
+      { name: 'cPanel Hosting & Deployment', context: 'Production domains, SSL, MySQL & cron' },
+      { name: 'Git, Docker & Cloud Deploys', context: 'Staging, Render & Cloudflare Pages' },
     ],
   },
 ];
