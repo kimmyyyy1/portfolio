@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#0D0D0D" />
+  <rect
+    x="2"
+    y="2"
+    width="60"
+    height="60"
+    rx="10"
+    stroke="#F7F5F0"
+    stroke-opacity="0.16"
+    stroke-width="1.5"
+  />
+  <!-- Crisp Editorial "K" -->
+  <path
+    d="M15 19V45M15 32L28 19M20.5 26.5L29.5 45"
+    stroke="#F7F5F0"
+    stroke-width="4.2"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Crisp Editorial "M" -->
+  <path
+    d="M35 45V19L43.5 32L52 19V45"
+    stroke="#F7F5F0"
+    stroke-width="4.2"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Terracotta Editorial Accent Dot -->
+  <circle cx="53.5" cy="13.5" r="3.5" fill="#C84B31" />
+</svg>
