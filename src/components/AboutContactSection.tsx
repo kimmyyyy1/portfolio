@@ -124,6 +124,18 @@ export function AboutContactSection({ onOpenResume }: AboutContactSectionProps) 
                   GitHub
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
+
+                {PROFILE.linkedinUrl && (
+                  <a
+                    href={PROFILE.linkedinUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#5A5752] transition hover:text-[#0D0D0D] dark:text-[#9A958E] dark:hover:text-[#F5F2EB]"
+                  >
+                    LinkedIn
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                )}
               </div>
             </div>
           </Reveal>

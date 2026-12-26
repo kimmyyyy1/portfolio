@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Mail } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 
 export function Footer() {
@@ -19,6 +19,17 @@ export function Footer() {
             <Github className="h-3.5 w-3.5" />
             GitHub
           </a>
+          {PROFILE.linkedinUrl && (
+            <a
+              href={PROFILE.linkedinUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#5A5752] transition hover:text-[#C84B31] dark:text-[#9A958E] dark:hover:text-[#E07A5F]"
+            >
+              <Linkedin className="h-3.5 w-3.5" />
+              LinkedIn
+            </a>
+          )}
           <a
             href={`mailto:${PROFILE.email}`}
             className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-[#5A5752] transition hover:text-[#C84B31] dark:text-[#9A958E] dark:hover:text-[#E07A5F]"

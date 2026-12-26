@@ -106,7 +106,7 @@ export const PROFILE = {
   location: 'Philippines',
   availability: 'Open to Full-Time & Freelance Opportunities',
   // CUSTOMIZE: Add your LinkedIn URL, phone number, or live demo URLs below when ready
-  linkedinUrl: '',
+  linkedinUrl: 'https://www.linkedin.com/in/kim-medrano/',
   phone: '',
   education: {
     school: 'Tarlac State University',
